@@ -1,0 +1,78 @@
+[0.006s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xtroncs/my_robot_ws1/mac_num_drive1/src/macnum -DCMAKE_INSTALL_PREFIX=/home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.083s] -- The CXX compiler identification is GNU 11.4.0
+[0.087s] -- Detecting C compiler ABI info
+[0.114s] -- Detecting C compiler ABI info - done
+[0.117s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.117s] -- Detecting C compile features
+[0.117s] -- Detecting C compile features - done
+[0.118s] -- Detecting CXX compiler ABI info
+[0.147s] -- Detecting CXX compiler ABI info - done
+[0.151s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.151s] -- Detecting CXX compile features
+[0.151s] -- Detecting CXX compile features - done
+[0.152s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.211s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.248s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.267s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.269s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.273s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.278s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.284s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.303s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.304s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.338s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.351s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.372s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.376s] -- Looking for pthread.h
+[0.407s] -- Looking for pthread.h - found
+[0.407s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.433s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.433s] -- Found Threads: TRUE  
+[0.482s] -- Configuring done
+[0.484s] -- Generating done
+[0.485s] -- Build files have been written to: /home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum
+[0.489s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/xtroncs/my_robot_ws1/mac_num_drive1/src/macnum -DCMAKE_INSTALL_PREFIX=/home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum
+[0.489s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum -- -j2 -l2
+[0.502s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum -- -j2 -l2
+[0.506s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum
+[0.508s] -- Install configuration: ""
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/ament_index/resource_index/package_run_dependencies/macnum
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/ament_index/resource_index/parent_prefix_path/macnum
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/environment/ament_prefix_path.sh
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/environment/ament_prefix_path.dsv
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/environment/path.sh
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/environment/path.dsv
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/local_setup.bash
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/local_setup.sh
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/local_setup.zsh
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/local_setup.dsv
+[0.508s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/package.dsv
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/ament_index/resource_index/packages/macnum
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/cmake/macnumConfig.cmake
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/cmake/macnumConfig-version.cmake
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/package.xml
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/mecanum_bot.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/PID.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/recs.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/bridge.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/pid_params.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/lib/macnum/params/quat_to_eul.py
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/config
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/config/drive_bot.rviz
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/config/joystick_gazebo.yaml
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/config/joystick.yaml
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/config/view_bot.rviz
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/description
+[0.509s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/description/inertial_macros.xacro
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/description/robot.urdf.xacro
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/description/robot_core.xacro
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/description/gazebo_control.xacro
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch/rsp.launch.py
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch/mec_bot.launch.py
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch/launch_sim.launch.py
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch/controlled_mec_bot.launch.py
+[0.510s] -- Installing: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/macnum/share/macnum/launch/joystick.launch.py
+[0.515s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum

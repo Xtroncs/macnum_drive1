@@ -1,0 +1,40 @@
+[0.005s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg -- -j2 -l2
+[0.026s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg -- -j2 -l2
+[0.029s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg
+[0.032s] -- Install configuration: ""
+[0.032s] -- Execute custom install script
+[0.032s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/package_run_dependencies/mobile_project_pkg
+[0.032s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/parent_prefix_path/mobile_project_pkg
+[0.032s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/ament_prefix_path.sh
+[0.032s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/ament_prefix_path.dsv
+[0.032s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/path.sh
+[0.033s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/path.dsv
+[0.033s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.bash
+[0.033s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.sh
+[0.033s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.zsh
+[0.033s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.dsv
+[0.034s] -- Symlinking: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/package.dsv
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/packages/mobile_project_pkg
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/cmake/mobile_project_pkgConfig.cmake
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/cmake/mobile_project_pkgConfig-version.cmake
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/package.xml
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/PID.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/bridge.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/mecanum_bot.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/pid_params.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/quat_to_eul.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/lib/mobile_project_pkg/params/recs.py
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/config/drive_bot.rviz
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/config/joystick.yaml
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/config/joystick_gazebo.yaml
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/config/view_bot.rviz
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/description/gazebo_control.xacro
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/description/inertial_macros.xacro
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/description/robot.urdf.xacro
+[0.038s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/description/robot_core.xacro
+[0.039s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/launch/controlled_mec_bot.launch.py
+[0.039s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/launch/joystick.launch.py
+[0.039s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/launch/launch_sim.launch.py
+[0.039s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/launch/mec_bot.launch.py
+[0.039s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/launch/rsp.launch.py
+[0.039s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg

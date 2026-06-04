@@ -1,0 +1,9 @@
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/uninstall.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/macnum_uninstall.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/test.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/edit_cache.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/rebuild_cache.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/list_install_components.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/install.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/install/local.dir
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/macnum/CMakeFiles/install/strip.dir

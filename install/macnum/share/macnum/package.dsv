@@ -1,0 +1,8 @@
+source;share/macnum/hook/cmake_prefix_path.ps1
+source;share/macnum/hook/cmake_prefix_path.dsv
+source;share/macnum/hook/cmake_prefix_path.sh
+source;share/macnum/local_setup.bash
+source;share/macnum/local_setup.dsv
+source;share/macnum/local_setup.ps1
+source;share/macnum/local_setup.sh
+source;share/macnum/local_setup.zsh

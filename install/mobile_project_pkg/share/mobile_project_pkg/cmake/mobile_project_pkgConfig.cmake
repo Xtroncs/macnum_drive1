@@ -1,0 +1,1 @@
+/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg/ament_cmake_core/mobile_project_pkgConfig.cmake

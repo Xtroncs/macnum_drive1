@@ -1,0 +1,4 @@
+source;share/macnum/local_setup.bash
+source;share/macnum/local_setup.dsv
+source;share/macnum/local_setup.sh
+source;share/macnum/local_setup.zsh

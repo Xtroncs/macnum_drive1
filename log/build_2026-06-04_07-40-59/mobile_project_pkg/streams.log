@@ -1,0 +1,29 @@
+[0.005s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg -- -j2 -l2
+[0.031s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg -- -j2 -l2
+[0.034s] Invoking command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg
+[0.036s] -- Install configuration: ""
+[0.037s] -- Execute custom install script
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/package_run_dependencies/mobile_project_pkg
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/parent_prefix_path/mobile_project_pkg
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/ament_prefix_path.sh
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/ament_prefix_path.dsv
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/path.sh
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/environment/path.dsv
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.bash
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.sh
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.zsh
+[0.037s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/local_setup.dsv
+[0.037s] -- Symlinking: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/package.dsv
+[0.040s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/ament_index/resource_index/packages/mobile_project_pkg
+[0.040s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/cmake/mobile_project_pkgConfig.cmake
+[0.040s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/cmake/mobile_project_pkgConfig-version.cmake
+[0.040s] -- Up-to-date symlink: /home/xtroncs/my_robot_ws1/mac_num_drive1/install/mobile_project_pkg/share/mobile_project_pkg/package.xml
+[0.040s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:105 (message):
+[0.040s]   ament_cmake_symlink_install_directory() can't find
+[0.040s]   '/home/xtroncs/my_robot_ws1/mac_num_drive1/src/macnum/src/'
+[0.040s] Call Stack (most recent call first):
+[0.040s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:361 (ament_cmake_symlink_install_directory)
+[0.040s]   cmake_install.cmake:46 (include)
+[0.040s] 
+[0.040s] [0m
+[0.043s] Invoked command in '/home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xtroncs/my_robot_ws1/mac_num_drive1/build/mobile_project_pkg
